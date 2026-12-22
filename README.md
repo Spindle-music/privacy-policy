@@ -1,4 +1,6 @@
 **Spindle privacy policy**
+
+
 **Last updated: December 21, 2026**
 
 Spindle is a music player app for Android. This policy explains what information Spindle uses and how.
